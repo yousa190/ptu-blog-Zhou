@@ -1,0 +1,25 @@
+server:
+  port: 7777
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/blog?serverTimezone=Asia/Shanghai&useUnicode=true&characterEncoding=utf-8
+    username: root
+    password: 530227177
+  servlet:
+    multipart:
+      max-file-size: 2MB
+      max-request-size: 5MB
+mybatis-plus:
+  configuration:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+  global-config:
+    db-config:
+      logic-delete-field: delFlag
+      logic-delete-value: 1
+      logic-not-delete-value: 0
+      id-type: auto
+
+oss:
+  accessKey: RD_0iL9rbr1r2qUgnjKgyi1EQ-WkGWmy3Wtw-RBZ
+  secretKey: JBnfBDbFWC2IB9Z_F8oRf1wKXwppiEfMT9ljpJhi
+  bucket: bokeprivaty
